@@ -1,14 +1,13 @@
 (function () {
-  // 1. Theme toggle
   var root = document.documentElement;
+
+  // 1. Theme toggle
   var themeToggle = document.getElementById('themeToggle');
   if (themeToggle) {
     themeToggle.addEventListener('click', function () {
       var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
       root.setAttribute('data-theme', next);
-      try {
-        localStorage.setItem('rs-theme', next);
-      } catch (e) {}
+      try { localStorage.setItem('rs-theme', next); } catch (e) {}
     });
   }
 
@@ -20,7 +19,7 @@
     });
   }
 
-  // 3. Live Kathmandu time (Asia/Kathmandu)
+  // 3. Live Kathmandu time
   var timeEl = document.getElementById('nepalTime');
   function updateTime() {
     if (!timeEl) return;
@@ -45,7 +44,16 @@
     yearEl.textContent = String(new Date().getFullYear());
   }
 
-  // 5. Copy buttons with toast feedback
+  // 5. Cursor-following spotlight on cards
+  document.querySelectorAll('.spotlight').forEach(function (card) {
+    card.addEventListener('pointermove', function (e) {
+      var rect = card.getBoundingClientRect();
+      card.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
+      card.style.setProperty('--my', (e.clientY - rect.top) + 'px');
+    });
+  });
+
+  // 6. Copy buttons + toast
   var toastEl = document.getElementById('toast');
   var toastTimer;
   function showToast(msg) {
@@ -63,21 +71,19 @@
       var value = btn.getAttribute('data-copy') || '';
       if (!value) return;
 
-      function onDone() {
+      function done() {
         var orig = btn.textContent;
         btn.textContent = 'Copied';
-        showToast('Copied to clipboard: ' + value);
-        setTimeout(function () {
-          btn.textContent = orig;
-        }, 1600);
+        showToast('Copied: ' + value);
+        setTimeout(function () { btn.textContent = orig; }, 1600);
       }
 
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(value).then(onDone).catch(function () {
-          fallbackCopy(value, onDone);
+        navigator.clipboard.writeText(value).then(done).catch(function () {
+          fallbackCopy(value, done);
         });
       } else {
-        fallbackCopy(value, onDone);
+        fallbackCopy(value, done);
       }
     });
   });
@@ -89,10 +95,7 @@
     ta.style.opacity = '0';
     document.body.appendChild(ta);
     ta.select();
-    try {
-      document.execCommand('copy');
-      cb();
-    } catch (e) {}
+    try { document.execCommand('copy'); cb(); } catch (e) {}
     document.body.removeChild(ta);
   }
 })();

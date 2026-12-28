@@ -3,28 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rojan Man Sthapit — CV &amp; Portfolio</title>
-  <meta name="description" content="Personal CV, portfolio, skills, and social links of Rojan Man Sthapit — Software Engineer &amp; FinTech Developer based in Kathmandu, Nepal." />
+  <title>Rojan Man Sthapit — Software Developer</title>
+  <meta name="description" content="Personal CV, portfolio, skills, and social links of Rojan Man Sthapit — Software Developer based in Kathmandu, Nepal." />
   <link rel="canonical" href="https://rojansthapit.com.np/" />
 
   <!-- Open Graph / Social -->
   <meta property="og:type" content="profile" />
-  <meta property="og:title" content="Rojan Man Sthapit — CV &amp; Portfolio" />
-  <meta property="og:description" content="Software Engineer, Core Banking &amp; FinTech Developer, and AI Enthusiast based in Kathmandu, Nepal." />
+  <meta property="og:title" content="Rojan Man Sthapit — Software Developer" />
+  <meta property="og:description" content="Software Developer, Core Banking &amp; FinTech specialist, and AI Automation builder based in Kathmandu, Nepal." />
   <meta property="og:url" content="https://rojansthapit.com.np/" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Rojan Man Sthapit — CV &amp; Portfolio" />
-  <meta name="twitter:description" content="Software Engineer, Core Banking &amp; FinTech Developer based in Kathmandu, Nepal." />
   <meta property="og:image" content="https://rojansthapit.com.np/assets/profile.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Rojan Man Sthapit — Software Developer" />
+  <meta name="twitter:description" content="Software Developer based in Kathmandu, Nepal." />
   <meta name="twitter:image" content="https://rojansthapit.com.np/assets/profile.jpg" />
 
-  <!-- Favicon (inline SVG monogram) -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f172a'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%2338bdf8' font-family='system-ui,sans-serif' font-weight='800' font-size='28'%3ERS%3C/text%3E%3C/svg%3E" />
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%2308090c'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%2322d3ee' font-family='system-ui,sans-serif' font-weight='800' font-size='26'%3ERS%3C/text%3E%3C/svg%3E" />
 
-  <!-- Fonts -->
+  <!-- Modern Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
 
@@ -35,8 +35,6 @@
         var saved = localStorage.getItem('rs-theme');
         if (saved === 'light' || saved === 'dark') {
           document.documentElement.setAttribute('data-theme', saved);
-        } else if (window.matchMedia('(prefers-color-scheme: light)').matches) {
-          document.documentElement.setAttribute('data-theme', 'light');
         }
       } catch (e) {}
     })();
@@ -51,7 +49,7 @@
     "url": "https://rojansthapit.com.np/",
     "email": "mailto:sthapit.rojan@gmail.com",
     "telephone": "+9779851237839",
-    "jobTitle": "Software Engineer",
+    "jobTitle": "Software Developer",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Kathmandu",
@@ -67,302 +65,308 @@
   </script>
 </head>
 <body>
-  <div class="bg-grid" aria-hidden="true"></div>
-  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
-  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+  <div class="ambient" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="noise"></div>
+  </div>
 
-  <div class="container">
-    <!-- Top Bar -->
-    <header class="topbar no-print">
-      <a class="brand" href="#top" aria-label="Rojan Man Sthapit home">
-        <span class="brand-dot"></span>
+  <!-- Floating Glass Header -->
+  <header class="nav-wrap no-print">
+    <nav class="nav-pill" aria-label="Primary navigation">
+      <a class="nav-brand" href="#top">
+        <span class="nav-dot"></span>
         <span>rojansthapit.com.np</span>
       </a>
-      <div class="topbar-actions">
-        <button id="printBtn" class="btn btn-ghost" type="button" title="Print or Save as PDF">
+      <div class="nav-links">
+        <a href="#top">About</a>
+        <a href="#work">Work</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button id="printBtn" class="icon-btn" type="button" title="Print / Save as PDF" aria-label="Print or Save as PDF">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M6 9V2h12v7" />
             <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
             <rect x="6" y="14" width="12" height="8" rx="1" />
           </svg>
-          <span>Print / PDF</span>
         </button>
-        <button id="themeToggle" class="btn btn-icon" type="button" aria-label="Toggle light and dark theme" title="Toggle theme">
-          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle theme" title="Toggle light / dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4" />
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
           </svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
           </svg>
         </button>
       </div>
-    </header>
+    </nav>
+  </header>
 
-    <!-- Bento Grid -->
-    <main id="top" class="bento-grid">
+  <main id="top" class="shell">
+    <div class="bento">
 
-      <!-- 1. Hero / Profile Card (2x2 on desktop) -->
-      <section class="card card-hero span-2 row-2">
-        <div class="hero-top">
-          <div class="avatar avatar-photo">
-            <img src="assets/profile.jpg" alt="Rojan Man Sthapit" />
-          </div>
-          <span class="status-pill">
-            <span class="pulse-dot"></span>
-            Available to connect
+      <!-- HERO BIO CARD (spans 2 cols) -->
+      <section class="card card-hero span-2 row-2 spotlight">
+        <div class="hero-meta-row">
+          <span class="status-badge">
+            <span class="status-dot"></span>
+            Available for opportunities
           </span>
+          <span class="mono-tag">KTM &middot; <span id="nepalTime">--:-- NPT</span></span>
         </div>
 
-        <div class="hero-body">
-          <p class="eyebrow">Hello, I'm</p>
-          <h1 class="hero-name">Rojan Man Sthapit</h1>
-          <p class="hero-role">Software Engineer &middot; Core Banking &amp; FinTech &middot; AI Automation</p>
-          <p class="hero-bio">
-            Based in Kathmandu, Nepal, I build reliable enterprise banking systems, SQL Server backends,
-            desktop UI modernization frameworks, and practical AI-assisted automation workflows.
+        <div class="hero-copy">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-title">Rojan Man<br /><span class="gradient-text">Sthapit</span></h1>
+          <p class="hero-role">Software Developer</p>
+          <p class="hero-desc">
+            I build reliable core banking software, high-throughput SQL Server backends,
+            modernized desktop interfaces, and practical AI-powered automation workflows
+            from Kathmandu, Nepal.
           </p>
         </div>
 
-        <div class="hero-actions no-print">
+        <div class="hero-cta no-print">
           <a class="btn btn-primary" href="mailto:sthapit.rojan@gmail.com">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect width="20" height="16" x="2" y="4" rx="2" />
-              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            <span>Get in touch</span>
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M12 5l7 7-7 7" />
             </svg>
-            <span>Email Me</span>
           </a>
-          <a class="btn btn-secondary" href="https://github.com/RojanSthapit" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+          <a class="btn btn-ghost" href="https://github.com/RojanSthapit" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/rojan-man-sthapit-093b8756/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </section>
+
+      <!-- PORTRAIT CARD (spans 1 col, 2 rows) -->
+      <section class="card card-portrait row-2 spotlight">
+        <div class="portrait-wrap">
+          <img src="assets/profile.jpg" alt="Rojan Man Sthapit — Software Developer" />
+          <div class="portrait-fade"></div>
+          <div class="portrait-caption">
+            <span class="portrait-name">Rojan Man Sthapit</span>
+            <span class="portrait-sub">Software Developer &middot; FinTech</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUICK STATS / FOCUS CARD -->
+      <section class="card card-stat spotlight">
+        <span class="label">Primary Focus</span>
+        <div class="stat-value">FinTech</div>
+        <p class="muted tiny-body">Core banking, SQL Server, desktop UI &amp; automation pipelines.</p>
+      </section>
+
+      <!-- LOCATION MINI CARD -->
+      <section class="card card-location spotlight">
+        <div class="card-top">
+          <span class="label">Based In</span>
+          <span class="mono-tag">NP</span>
+        </div>
+        <h2 class="loc-title">Kathmandu, Nepal</h2>
+        <p class="mono muted coords">27.7170&deg; N, 85.2977&deg; E</p>
+        <a class="text-link no-print" href="https://www.google.com/maps?q=27.717000722003597,85.29765323188691" target="_blank" rel="noopener noreferrer">
+          Open map &nearr;
+        </a>
+      </section>
+
+      <!-- SOCIAL ROW: 4 sleek bento tiles -->
+      <a class="card card-social is-github spotlight" href="https://github.com/RojanSthapit" target="_blank" rel="noopener noreferrer">
+        <div class="soc-top">
+          <div class="soc-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
               <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
             </svg>
-            <span>GitHub</span>
-          </a>
-          <a class="btn btn-secondary" href="https://www.linkedin.com/in/rojan-man-sthapit-093b8756/" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+          </div>
+          <span class="arrow">&nearr;</span>
+        </div>
+        <div class="soc-info">
+          <strong>GitHub</strong>
+          <span class="mono muted">@RojanSthapit</span>
+        </div>
+      </a>
+
+      <a class="card card-social is-linkedin spotlight" href="https://www.linkedin.com/in/rojan-man-sthapit-093b8756/" target="_blank" rel="noopener noreferrer">
+        <div class="soc-top">
+          <div class="soc-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
               <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
             </svg>
-            <span>LinkedIn</span>
-          </a>
+          </div>
+          <span class="arrow">&nearr;</span>
+        </div>
+        <div class="soc-info">
+          <strong>LinkedIn</strong>
+          <span class="mono muted">rojan-man-sthapit</span>
+        </div>
+      </a>
+
+      <a class="card card-social is-facebook spotlight" href="https://www.facebook.com/euglenarose" target="_blank" rel="noopener noreferrer">
+        <div class="soc-top">
+          <div class="soc-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+              <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95Z" />
+            </svg>
+          </div>
+          <span class="arrow">&nearr;</span>
+        </div>
+        <div class="soc-info">
+          <strong>Facebook</strong>
+          <span class="mono muted">/euglenarose</span>
+        </div>
+      </a>
+
+      <a class="card card-social is-instagram spotlight" href="https://www.instagram.com/rozan_sthapit/" target="_blank" rel="noopener noreferrer">
+        <div class="soc-top">
+          <div class="soc-icon">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+            </svg>
+          </div>
+          <span class="arrow">&nearr;</span>
+        </div>
+        <div class="soc-info">
+          <strong>Instagram</strong>
+          <span class="mono muted">@rozan_sthapit</span>
+        </div>
+      </a>
+
+      <!-- SELECTED WORK SECTION -->
+      <section id="work" class="card span-4 spotlight">
+        <div class="card-top">
+          <span class="label">Selected Work</span>
+          <span class="mono-tag">01 — 04</span>
+        </div>
+        <div class="work-grid">
+          <article class="work-item">
+            <span class="work-num">01</span>
+            <h3>Core Banking Accounting Engines</h3>
+            <p class="muted">Stored procedures for periodic profit booking, recovery, end-of-month processing, and reversal workflows with audit-ready GL mappings.</p>
+            <div class="work-tags"><span>SQL Server</span><span>T-SQL</span><span>FinTech</span></div>
+          </article>
+
+          <article class="work-item">
+            <span class="work-num">02</span>
+            <h3>Statement &amp; Alert Automation</h3>
+            <p class="muted">Automated statement queuing, email delivery, SMS alerting, and operational monitoring modules with templates and opt-in tracking.</p>
+            <div class="work-tags"><span>Delphi</span><span>Automation</span><span>Messaging</span></div>
+          </article>
+
+          <article class="work-item">
+            <span class="work-num">03</span>
+            <h3>Desktop UI Modernization</h3>
+            <p class="muted">Reusable theming framework supporting dark/light palettes, keyboard smart search, font scaling, and enhanced grid/report exporting.</p>
+            <div class="work-tags"><span>UI/UX</span><span>Delphi 5 / XE3</span><span>Themes</span></div>
+          </article>
+
+          <article class="work-item">
+            <span class="work-num">04</span>
+            <h3>Workflow &amp; Productivity Tools</h3>
+            <p class="muted">Lightweight web applications for task tracking, work logs, reporting, and personal automation pipelines using Python and modern web tech.</p>
+            <div class="work-tags"><span>Python</span><span>Web</span><span>Cloudflare</span></div>
+          </article>
         </div>
       </section>
 
-      <!-- 2. Location & Live Time Card -->
-      <section class="card card-location span-2">
-        <div class="card-header">
-          <span class="card-label">Location</span>
-          <span class="mono-badge" id="nepalTime">--:-- NPT</span>
+      <!-- TECH STACK CARD -->
+      <section id="stack" class="card span-2 spotlight">
+        <div class="card-top">
+          <span class="label">Tech Stack</span>
+          <span class="mono-tag">Core Tools</span>
         </div>
-        <div class="location-content">
-          <div>
-            <h2 class="card-title">Kathmandu, Nepal</h2>
-            <p class="muted mono small">27.7170&deg; N, 85.2977&deg; E</p>
-            <a class="inline-link no-print" href="https://www.google.com/maps?q=27.717000722003597,85.29765323188691" target="_blank" rel="noopener noreferrer">
-              Open in Google Maps &rarr;
-            </a>
-          </div>
-          <div class="map-frame no-print" aria-label="Map preview of Kathmandu coordinates">
-            <iframe
-              title="Rojan Man Sthapit Location Map"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              src="https://www.openstreetmap.org/export/embed.html?bbox=85.2856%2C27.7090%2C85.3097%2C27.7250&amp;layer=mapnik&amp;marker=27.717000722003597%2C85.29765323188691">
-            </iframe>
-          </div>
-        </div>
-      </section>
-
-      <!-- 3. Direct Contact Card -->
-      <section class="card card-contact span-2">
-        <div class="card-header">
-          <span class="card-label">Contact</span>
-          <span class="mono-badge">Direct</span>
-        </div>
-        <div class="contact-list">
-          <div class="contact-item">
-            <div class="contact-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect width="20" height="16" x="2" y="4" rx="2" />
-                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-              </svg>
-            </div>
-            <div class="contact-meta">
-              <span class="muted tiny">Email</span>
-              <a href="mailto:sthapit.rojan@gmail.com">sthapit.rojan@gmail.com</a>
-            </div>
-            <button class="copy-btn no-print" type="button" data-copy="sthapit.rojan@gmail.com" aria-label="Copy email address">Copy</button>
-          </div>
-
-          <div class="contact-item">
-            <div class="contact-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-              </svg>
-            </div>
-            <div class="contact-meta">
-              <span class="muted tiny">Phone</span>
-              <a href="tel:+9779851237839">+977 9851237839</a>
-            </div>
-            <button class="copy-btn no-print" type="button" data-copy="+9779851237839" aria-label="Copy phone number">Copy</button>
-          </div>
-        </div>
-      </section>
-
-      <!-- 4. Social Tile: GitHub -->
-      <a class="card card-social social-github" href="https://github.com/RojanSthapit" target="_blank" rel="noopener noreferrer">
-        <div class="social-icon">
-          <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true">
-            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z" />
-          </svg>
-        </div>
-        <div>
-          <div class="social-name">GitHub</div>
-          <div class="social-handle">@RojanSthapit</div>
-        </div>
-        <span class="social-arrow" aria-hidden="true">&#8599;</span>
-      </a>
-
-      <!-- 5. Social Tile: LinkedIn -->
-      <a class="card card-social social-linkedin" href="https://www.linkedin.com/in/rojan-man-sthapit-093b8756/" target="_blank" rel="noopener noreferrer">
-        <div class="social-icon">
-          <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true">
-            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
-          </svg>
-        </div>
-        <div>
-          <div class="social-name">LinkedIn</div>
-          <div class="social-handle">rojan-man-sthapit</div>
-        </div>
-        <span class="social-arrow" aria-hidden="true">&#8599;</span>
-      </a>
-
-      <!-- 6. Social Tile: Facebook -->
-      <a class="card card-social social-facebook" href="https://www.facebook.com/euglenarose" target="_blank" rel="noopener noreferrer">
-        <div class="social-icon">
-          <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true">
-            <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95Z" />
-          </svg>
-        </div>
-        <div>
-          <div class="social-name">Facebook</div>
-          <div class="social-handle">/euglenarose</div>
-        </div>
-        <span class="social-arrow" aria-hidden="true">&#8599;</span>
-      </a>
-
-      <!-- 7. Social Tile: Instagram -->
-      <a class="card card-social social-instagram" href="https://www.instagram.com/rozan_sthapit/" target="_blank" rel="noopener noreferrer">
-        <div class="social-icon">
-          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
-            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
-          </svg>
-        </div>
-        <div>
-          <div class="social-name">Instagram</div>
-          <div class="social-handle">@rozan_sthapit</div>
-        </div>
-        <span class="social-arrow" aria-hidden="true">&#8599;</span>
-      </a>
-
-      <!-- 8. Core Skills Card -->
-      <section class="card span-2">
-        <div class="card-header">
-          <span class="card-label">Tech Stack &amp; Skills</span>
-          <span class="mono-badge">Core</span>
-        </div>
-        <div class="chip-grid">
+        <div class="chips">
           <span class="chip">SQL Server &amp; T-SQL</span>
-          <span class="chip">Delphi (5 / XE3)</span>
-          <span class="chip">Core Banking Systems</span>
-          <span class="chip">FinTech &amp; Accounting</span>
-          <span class="chip">Stored Procedures &amp; Indexing</span>
-          <span class="chip">Desktop UI Modernization</span>
-          <span class="chip">Python Automation</span>
+          <span class="chip">Delphi 5 / XE3</span>
+          <span class="chip">Core Banking</span>
+          <span class="chip">Stored Procedures</span>
+          <span class="chip">Performance Tuning</span>
+          <span class="chip">Python</span>
           <span class="chip">PowerShell</span>
-          <span class="chip">HTML / CSS / JavaScript</span>
-          <span class="chip">Email &amp; SMS Alerting</span>
+          <span class="chip">HTML / CSS / JS</span>
           <span class="chip">Git &amp; GitHub</span>
           <span class="chip">Cloudflare Pages</span>
+          <span class="chip">UI Modernization</span>
+          <span class="chip">AI Automation</span>
         </div>
       </section>
 
-      <!-- 9. Certifications Card -->
-      <section class="card span-2">
-        <div class="card-header">
-          <span class="card-label">Certifications</span>
-          <span class="mono-badge">Verified</span>
+      <!-- CERTIFICATIONS CARD -->
+      <section class="card span-2 spotlight">
+        <div class="card-top">
+          <span class="label">Certifications</span>
+          <span class="mono-tag">Verified</span>
         </div>
-        <div class="timeline">
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
+        <div class="cert-list">
+          <div class="cert-item">
+            <div class="cert-badge">AI</div>
             <div>
-              <h3 class="item-title">The Ultimate AI Power Weekend</h3>
-              <p class="item-sub">The Digital School (IIDE) &middot; Certificate of Completion</p>
+              <strong>The Ultimate AI Power Weekend</strong>
+              <p class="muted tiny-body">The Digital School (IIDE) &middot; Certificate of Completion</p>
             </div>
           </div>
-          <div class="timeline-item">
-            <div class="timeline-dot subtle"></div>
+          <div class="cert-item">
+            <div class="cert-badge alt">+</div>
             <div>
-              <h3 class="item-title">Continuous Learning</h3>
-              <p class="item-sub">Cloudflare, modern web workflows, database tuning &amp; AI-assisted development</p>
+              <strong>Ongoing Skill Growth</strong>
+              <p class="muted tiny-body">Cloudflare, modern web workflows, database indexing &amp; AI-assisted development</p>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- 10. Selected Work / Portfolio Highlights -->
-      <section class="card span-4">
-        <div class="card-header">
-          <span class="card-label">Selected Work &amp; Focus Areas</span>
-          <span class="mono-badge">Portfolio</span>
+      <!-- CONTACT + MAP ROW -->
+      <section id="contact" class="card span-2 spotlight">
+        <div class="card-top">
+          <span class="label">Contact Direct</span>
+          <span class="mono-tag">Fast Reply</span>
         </div>
-        <div class="projects-grid">
-          <article class="project-tile">
-            <span class="project-tag">FinTech &middot; SQL</span>
-            <h3 class="item-title">Core Banking Accounting Engines</h3>
-            <p class="muted small">
-              Designed and tuned stored procedures for periodic profit booking, recovery, end-of-month processing, and reversal workflows with audit-ready GL mappings.
-            </p>
-          </article>
-
-          <article class="project-tile">
-            <span class="project-tag">Automation &middot; Messaging</span>
-            <h3 class="item-title">Statement &amp; Alert Automation Suite</h3>
-            <p class="muted small">
-              Built automated statement queuing, email delivery, SMS alerting, and operational monitoring modules with template designers and opt-in management.
-            </p>
-          </article>
-
-          <article class="project-tile">
-            <span class="project-tag">UI / UX &middot; Desktop</span>
-            <h3 class="item-title">Legacy Desktop UI Modernization</h3>
-            <p class="muted small">
-              Created reusable theming frameworks supporting dark/light palettes, keyboard smart search, font scaling, and enhanced grid/report exporting.
-            </p>
-          </article>
-
-          <article class="project-tile">
-            <span class="project-tag">Web &middot; Tools</span>
-            <h3 class="item-title">Workflow &amp; Productivity Web Apps</h3>
-            <p class="muted small">
-              Developed lightweight web tools for task tracking, work logs, monthly reporting, and personal automation pipelines using Python and modern web stacks.
-            </p>
-          </article>
+        <div class="contact-rows">
+          <div class="contact-row">
+            <div class="c-info">
+              <span class="c-label">Email</span>
+              <a href="mailto:sthapit.rojan@gmail.com">sthapit.rojan@gmail.com</a>
+            </div>
+            <button class="copy-btn no-print" type="button" data-copy="sthapit.rojan@gmail.com">Copy</button>
+          </div>
+          <div class="contact-row">
+            <div class="c-info">
+              <span class="c-label">Phone</span>
+              <a href="tel:+9779851237839">+977 9851237839</a>
+            </div>
+            <button class="copy-btn no-print" type="button" data-copy="+9779851237839">Copy</button>
+          </div>
         </div>
       </section>
 
-    </main>
+      <section class="card card-map span-2 spotlight no-print">
+        <div class="card-top">
+          <span class="label">Map Preview</span>
+          <a class="text-link inline" href="https://www.google.com/maps?q=27.717000722003597,85.29765323188691" target="_blank" rel="noopener noreferrer">Google Maps &nearr;</a>
+        </div>
+        <div class="map-box">
+          <iframe
+            title="Kathmandu Nepal Location"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=85.2856%2C27.7090%2C85.3097%2C27.7250&amp;layer=mapnik&amp;marker=27.717000722003597%2C85.29765323188691">
+          </iframe>
+        </div>
+      </section>
 
-    <!-- Footer -->
+    </div>
+
     <footer class="footer">
-      <p>&copy; <span id="year">2026</span> Rojan Man Sthapit &middot; Hosted on GitHub &amp; Cloudflare Pages</p>
-      <p class="no-print"><a href="#top" class="inline-link">Back to top &uarr;</a></p>
+      <span>&copy; <span id="year">2026</span> Rojan Man Sthapit &middot; Software Developer</span>
+      <span class="mono muted">rojansthapit.com.np &middot; GitHub + Cloudflare Pages</span>
     </footer>
-  </div>
+  </main>
 
-  <!-- Toast notification -->
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script src="script.js"></script>
